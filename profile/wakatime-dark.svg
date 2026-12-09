@@ -1,8 +1,8 @@
 
       <svg
         width="495"
-        height="760"
-        viewBox="0 0 495 760"
+        height="785"
+        viewBox="0 0 495 785"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -670,11 +670,21 @@
             fill="#858585"
           />
         
+          <rect
+            mask="url(#rect-mask)"
+            data-testid="lang-progress"
+            x="464.9534999999999"
+            y="0"
+            width="0"
+            height="8"
+            fill="#858585"
+          />
+        
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go - 880 hrs 17 mins
+        Go - 880 hrs 27 mins
       </text>
     </g>
   
@@ -702,7 +712,7 @@
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 41 hrs 50 mins
+        JSON - 41 hrs 51 mins
       </text>
     </g>
   
@@ -1057,6 +1067,13 @@
     </g>
   
     <g transform="translate(230, 700)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Diff - 1 min
+      </text>
+    </g>
+  
+    <g transform="translate(25, 725)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Prettier File - 1 min
